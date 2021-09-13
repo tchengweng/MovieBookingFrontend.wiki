@@ -61,7 +61,7 @@ Possible Response Message
 ## Reserve seat policy
 Movie seats are reserved on a first come first serve basis. 
 
-Reserve requests are handled by the backend (SpringBoot and MongoDB Altas Database).  
+Reserve requests are handled by the backend (SpringBoot and MongoDB Atlas Database).  
 Data inconsistency is prevented by MongoDB atomic operations.  
 
 # Heroku
